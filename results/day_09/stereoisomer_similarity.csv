@@ -1,0 +1,5 @@
+isomer_1,isomer_2,standard_similarity,chiral_similarity
+0,0,1.0,1.0
+0,1,1.0,0.75
+1,0,1.0,0.75
+1,1,1.0,1.0
