@@ -1,0 +1,6 @@
+metric,count,percentage
+Total records,12,100.0
+Valid records,10,83.33333333333334
+Invalid records,2,16.666666666666664
+Duplicate records,4,33.33333333333333
+Unique standardized molecules,6,50.0

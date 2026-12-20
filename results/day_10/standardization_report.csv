@@ -1,0 +1,13 @@
+ID,SMILES,standardized_SMILES,valid
+M001,CCO,CCO,True
+M002,OCC,CCO,True
+M003,CC(=O)O,CC(=O)O,True
+M004,CC(=O)[O-].[Na+],CC(=O)O,True
+M005,CC(=O)[O-],CC(=O)O,True
+M006,CC(=O)C,CC(C)=O,True
+M007,C=C(O)C,CC(C)=O,True
+M008,C[C@H](O)C(=O)O,C[C@H](O)C(=O)O,True
+M009,C[C@@H](O)C(=O)O,C[C@@H](O)C(=O)O,True
+M010,XYZ123,,False
+M011,,,False
+M012,c1ccccc1,c1ccccc1,True
